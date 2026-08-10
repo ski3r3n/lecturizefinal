@@ -95,7 +95,7 @@ Lecturize is a platform that converts verbal teaching into concise, summarized r
 
 ## Getting Started
 
-You are strongly recommended to use the deployed version of Lecturize at [https://lecturize.ddns.net](https://lecturizepw.netlfiy.app). An alternative is [https://lecturize.vercel.app](https://lecturize.vercel.app)
+You are strongly recommended to use the deployed version of Lecturize at [https://lecturize.ddns.net](https://lecturize.ddns.net). An alternative is [https://lecturize.vercel.app](https://lecturize.vercel.app)
 
 However, if you wish to run it locally, you can follow the steps below.
 
