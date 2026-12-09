@@ -40,7 +40,7 @@
     "marked": "^13.0.0",
     "md-to-pdf": "^5.2.4",
     "multer": "^1.4.5-lts.1",
-    "next": "^14.2.3",
+    "next": "14.2.35",
     "next-client-cookies": "^1.1.1",
     "next-multiparty": "^0.7.0",
     "openai": "^4.47.1",
